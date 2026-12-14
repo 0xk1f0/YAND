@@ -10,10 +10,10 @@
         "astro": "astro"
     },
     "dependencies": {
-        "@astrojs/node": "~11.1",
+        "@astrojs/node": "~11.2",
         "@tailwindcss/vite": "~4.3",
         "arktype": "~3.0",
-        "astro": "~7.4",
+        "astro": "~7.5",
         "tailwindcss": "~4.3",
         "typescript": "~7.0",
         "yaml": "~2.9"
